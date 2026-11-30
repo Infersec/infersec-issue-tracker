@@ -14,4 +14,4 @@ New issue creations are bound by the repository rules, and infractions may lead 
  * Only comment if what you're about to say adds value (`+1` style comments are unwelcome)
  * Suggestions for pricing changes are out of scope
 
-The above rules apply to pasted logs - so check these thoroughly before sharing.
+The above rules apply to pasted logs - so check these thoroughly before sharing. The rules also apply to discussions, though more generally speaking.
